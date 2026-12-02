@@ -1,0 +1,31 @@
+# Persistent implementation context – Monarca
+
+## Mission
+Build a propensity solution that prioritizes customers by likelihood of contracting Crédito Ya and improves campaign effectiveness.
+
+## Non-negotiable invariants
+- This is a commercial propensity model, not a credit-risk/default model.
+- Preserve the distinction between propensity and Risk eligibility.
+- Do not change score or mora eligibility rules without Risk approval.
+- Every campaign has a configurable cutoff date.
+- Predictor values must have been available by the cutoff; extraction timestamp alone is not proof of availability.
+- Exclude `pagos_credito_monarca_90d` from the July 15, 2026 pilot predictors because its window is after the campaign.
+- Never overwrite historical predictions, model versions or campaign snapshots.
+- Label observed results separately from estimates and scenario outputs.
+- Do not claim causal effects from observational comparisons.
+- Advanced longitudinal/deep models are conditional on sufficient repeated observations and campaign history.
+
+## Business success metrics
+Primary:
+- Top-30% capture: target >=65% (brief baseline 44%).
+- Contact-list conversion: target >=16% (brief baseline 11%).
+- Cost per placed credit: target <=COP 22,000 (brief baseline COP 31,800).
+
+Reference operating constraint: up to 120,000 contacts per campaign, subject to business confirmation.
+
+## Working conventions
+- Use `docs/tasks/u1/task-package.yaml` as the canonical task manifest.
+- Each task has measurable acceptance criteria and a test plan.
+- Do not start blocked tasks until blockers are complete or explicitly waived.
+- Record decisions and assumptions in durable documentation.
+- Technology selection is deferred to TI assessment; do not assume a specific platform.
