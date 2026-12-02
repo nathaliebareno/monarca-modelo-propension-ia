@@ -1,0 +1,36 @@
+# Monarca – Decision Log
+
+## Approved
+- Model objective: estimate likelihood of contracting Crédito Ya.
+- MVP baseline model; longitudinal/deep approaches are experimental and conditional on data sufficiency.
+- Campaign cutoff is mandatory and configurable.
+- July 15, 2026 pilot predictor set excludes `pagos_credito_monarca_90d`.
+- Score and mora may be evaluated as predictors, eligibility filters or both; Risk approves policy changes.
+- MVP includes batch scoring, deciles, CSV, visual consultation, Excel and file-based feedback.
+- Preserve historical campaign snapshots, scores and model versions.
+- Primary success metrics: top-30% capture >=65%, list conversion >=16%, cost per placed credit <=COP 22,000.
+- Supplementary metrics include incremental margin, ROI, contactability, response, conversion by decile/segment/season and Risk controls.
+- Experiment should compare current strategy and model and include a no-contact holdout to estimate incremental contact impact.
+
+## Pending validation
+- Confirm source availability, historical depth and data access.
+- Validate temporal availability of every predictor.
+- Finalize Risk eligibility scenarios.
+- Select technology with TI.
+- Calculate experimental sample size, power, minimum detectable effect and group allocation.
+- Confirm exact experiment launch date and operating capacity.
+- Confirm financial definitions and costs included in net margin.
+
+
+## Additional design decisions to validate during implementation
+
+- Use a logistic model with splines or binning/WoE as champion candidate and a monotonic GBM as challenger; the final choice depends on out-of-sample evidence and Risk review.
+- Treat derived ratios/engagement features and an approximately eight-variable model as candidates/hypotheses, not mandatory final inputs.
+- Use Capture@k, lift, PR-AUC and expected conversion by list size; avoid accuracy as a primary metric and avoid SMOTE/under-sampling by default.
+- Bootstrap out-of-sample predictions to report intervals for sponsor goals and key metrics.
+- Rebuild all features point-in-time at scoring and run schema/PSI drift checks before each batch.
+- Apply Risk-approved mora eligibility before top-120,000 selection; use deterministic sequential rank and tie-break. If the model job fails or a blocking gate fails, revert to the current approved rule.
+- Maintain randomized 3–5% exploration capacity, subject to power/capacity approval, to mitigate feedback-loop bias.
+- In the February experiment, evaluate a digital-only arm to estimate the incremental value of calls relative to digital channels; a no-contact arm is a separate design choice. Uplift is deferred to a possible phase 2.
+- Measure approval rate by arm and obtain Risk's decision on any score floor.
+- Present business goals with point estimates and uncertainty intervals/ranges. The ~0.9% break-even contact probability is an indicative simplified economic calculation, not causal uplift.

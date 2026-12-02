@@ -1,0 +1,48 @@
+# Monarca – Conceptual Architecture
+
+## Flow
+1. Approved source systems and campaign history.
+2. Point-in-time campaign snapshot using a mandatory configurable cutoff.
+3. Data quality, temporal validation and feature engineering.
+4. Batch propensity model execution.
+5. Risk-approved eligibility rules applied separately from propensity estimation.
+6. Customer probability, decile and priority output.
+7. Scenario analysis and visual/Excel reporting.
+8. Operational CSV delivery to Marketing/call center.
+9. File-based campaign feedback ingestion.
+10. Historical retention, monitoring, calibration and evidence-based retraining.
+
+## Components
+- Data sources and access governance.
+- Campaign snapshot and temporal metadata.
+- Feature preparation and dictionary.
+- Baseline propensity model.
+- Eligibility and prioritization layer.
+- Scoring and decile outputs.
+- Commercial analysis and reporting.
+- Operational file generation and feedback.
+- Historical store and model governance.
+
+## Technology
+Technology choices are intentionally unresolved. TI and Analytics will select tools after discovery of existing infrastructure, access constraints, storage requirements and operating needs.
+
+## Key architecture invariants
+- Scoring/list generation must operate independently of the dashboard.
+- Campaign snapshots and predictions are immutable historical records.
+- Model version, cutoff, feature/data version and eligibility criteria are traceable.
+- File-based feedback is in MVP; automated CRM integration is future scope.
+
+
+## Additional modeling and operational controls
+
+- **Champion/challenger:** champion candidate is logistic regression with splines or binning/WoE; challenger is a gradient-boosted model with justified monotonicity constraints. Select based on out-of-sample ranking, calibration, stability, interpretability and operational fit, with Risk involved in review.
+- **Candidate features:** test balance/income, balance/transactions, an engagement index (campaign opened, App channel, transactions) and transaction-by-channel interaction. Approximately eight predictors is an initial parsimony hypothesis, not a hard-coded feature count. All must be reconstructed point-in-time.
+- **Evaluation:** prioritize Capture@k, lift, PR-AUC and expected conversion by list size. Report calibration separately. Do not use accuracy as the primary metric; do not apply SMOTE or under-sampling by default because the natural prevalence matters for probability calibration.
+- **Uncertainty and stability:** bootstrap out-of-sample predictions to give intervals for all sponsor goals and key KPIs. Review capture/conversion by tenure, channel and city, and monitor age bands even if age is not a predictor.
+- **Point-in-time and drift:** production predictors must be reconstructed as of each scoring cutoff using the same definitions/lookbacks as training. Before each batch, validate schema and compare population/features/score with the pilot/training reference using PSI; thresholds and actions require empirical calibration.
+- **Batch output:** validate schema, apply the Risk-approved mora filter, select up to the approved top 120,000, and export `id_cliente` plus deterministic sequential `prioridad` (1..N), with a deterministic tie-break.
+- **Resilience and lineage:** on job failure or blocking data/drift checks, do not release stale/partial model output; fall back to the current approved rule. Version model, feature definitions/code, training data and scoring snapshots.
+- **Monitoring:** report PSI by feature and score; after 60 days compare observed conversion by decile with expected conversion.
+- **Exploration:** reserve a randomized 3–5% of campaign capacity (illustratively 4,000–6,000 of 120,000; COP 14–21m at COP 3,500/contact) to observe outcomes outside model-selected customers and reduce feedback-loop bias. Final share is subject to power, capacity and approval.
+- **Incrementality:** propensity is not incremental lift. The July pilot had no no-contact group. The February experiment should consider a digital-only arm to isolate the incremental effect of calls relative to push/email, and a no-contact arm if feasible and powered. Uplift modeling is a possible phase 2.
+- **Risk and economics:** measure approval rate by arm and agree with Risk whether a score floor applies if lower-score customers are elevated. The simplified break-even contact propensity is approximately 0.9% (COP 3,500 / COP 380,000), but this is not a causal-incrementality threshold and does not override approval, capacity or eligibility policy.
