@@ -1,0 +1,76 @@
+planningWave: u1-monarca-propension
+tasksDir: docs/tasks/u1
+milestones:
+  - "M1: Discovery & Business Strategy"
+  - "M2: Data Foundation & Governance"
+  - "M3: Baseline Modeling & Validation"
+  - "M4: MVP Productization & Operations"
+  - "M5: Experiment Readiness & Execution"
+  - "M6: Monitoring & Continuous Improvement"
+tasks:
+  - id: TASK-001
+    file: docs/tasks/u1/001-kickoff-scope-and-owners.md
+  - id: TASK-002
+    file: docs/tasks/u1/002-inventory-data-sources.md
+  - id: TASK-003
+    file: docs/tasks/u1/003-confirm-data-access-and-permissions.md
+  - id: TASK-004
+    file: docs/tasks/u1/004-profile-data-quality.md
+  - id: TASK-005
+    file: docs/tasks/u1/005-audit-temporality-and-cutoffs.md
+  - id: TASK-006
+    file: docs/tasks/u1/006-assess-longitudinal-campaign-history.md
+  - id: TASK-007
+    file: docs/tasks/u1/007-establish-commercial-financial-baseline.md
+  - id: TASK-008
+    file: docs/tasks/u1/008-define-exploratory-business-strategy.md
+  - id: TASK-009
+    file: docs/tasks/u1/009-approve-mvp-scope.md
+  - id: TASK-010
+    file: docs/tasks/u1/010-define-campaign-data-contract.md
+  - id: TASK-011
+    file: docs/tasks/u1/011-build-point-in-time-pilot-dataset.md
+  - id: TASK-012
+    file: docs/tasks/u1/012-publish-feature-dictionary-and-quality-rules.md
+  - id: TASK-013
+    file: docs/tasks/u1/013-engineer-and-screen-features.md
+  - id: TASK-014
+    file: docs/tasks/u1/014-design-campaign-history-storage.md
+  - id: TASK-015
+    file: docs/tasks/u1/015-define-risk-eligibility-scenarios.md
+  - id: TASK-016
+    file: docs/tasks/u1/016-define-validation-and-leakage-protocol.md
+  - id: TASK-017
+    file: docs/tasks/u1/017-train-baseline-propensity-model.md
+  - id: TASK-018
+    file: docs/tasks/u1/018-evaluate-baseline-model.md
+  - id: TASK-019
+    file: docs/tasks/u1/019-assess-longitudinal-model-feasibility.md
+  - id: TASK-020
+    file: docs/tasks/u1/020-select-model-approach.md
+  - id: TASK-021
+    file: docs/tasks/u1/021-define-calibration-and-monitoring-protocol.md
+  - id: TASK-022
+    file: docs/tasks/u1/022-build-batch-scoring-and-prioritization.md
+  - id: TASK-023
+    file: docs/tasks/u1/023-build-decile-and-contact-scenario-analysis.md
+  - id: TASK-024
+    file: docs/tasks/u1/024-define-campaign-feedback-file.md
+  - id: TASK-025
+    file: docs/tasks/u1/025-deliver-visual-report-and-excel.md
+  - id: TASK-026
+    file: docs/tasks/u1/026-prepare-operational-csv-and-runbook.md
+  - id: TASK-027
+    file: docs/tasks/u1/027-design-statistical-experiment.md
+  - id: TASK-028
+    file: docs/tasks/u1/028-obtain-experiment-and-risk-approvals.md
+  - id: TASK-029
+    file: docs/tasks/u1/029-execute-experiment-and-capture-outcomes.md
+  - id: TASK-030
+    file: docs/tasks/u1/030-analyze-experiment-and-business-impact.md
+  - id: TASK-031
+    file: docs/tasks/u1/031-operationalize-monitoring-calibration-and-retraining.md
+  - id: TASK-032
+    file: docs/tasks/u1/032-bootstrap-uncertainty-intervals.md
+  - id: TASK-033
+    file: docs/tasks/u1/033-implement-pre-scoring-drift-gate.md
