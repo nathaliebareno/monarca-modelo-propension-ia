@@ -1,0 +1,189 @@
+---
+planningWave: u1-monarca-propension
+linearProject: ea440d478db2
+publishedAt: '2026-12-02T17:22:52Z'
+milestones:
+  'M1: Discovery & Business Strategy':
+    milestoneId: a6a8a69c-ea0a-4842-81b9-714af5640587
+    name: 'M1: Discovery & Business Strategy'
+  'M2: Data Foundation & Governance':
+    milestoneId: 4eb84e72-06ca-43e7-9ccf-f35b4f87a453
+    name: 'M2: Data Foundation & Governance'
+  'M3: Baseline Modeling & Validation':
+    milestoneId: 29a6b03b-8895-4ae6-96ce-087adf2ecaa8
+    name: 'M3: Baseline Modeling & Validation'
+  'M4: MVP Productization & Operations':
+    milestoneId: 845a6062-7f82-4c68-91c5-ff8a67984b16
+    name: 'M4: MVP Productization & Operations'
+  'M5: Experiment Readiness & Execution':
+    milestoneId: 7c43880c-0b4b-41c3-981f-35ec3f2b561f
+    name: 'M5: Experiment Readiness & Execution'
+  'M6: Monitoring & Continuous Improvement':
+    milestoneId: 994d49fa-5e48-4143-a23d-460f812ee3e9
+    name: 'M6: Monitoring & Continuous Improvement'
+tasks:
+  TASK-001:
+    issue: NAT-5
+    issueId: db39c6c8-e9e3-4e5c-8649-08e2385894f9
+    url: https://linear.app/barenonathalie/issue/NAT-5/confirm-project-scope-stakeholders-and-decision-owners
+    file: docs/tasks/u1/001-kickoff-scope-and-owners.md
+  TASK-002:
+    issue: NAT-6
+    issueId: d7416082-aede-4cbf-b4e9-ec0c8df1e1d0
+    url: https://linear.app/barenonathalie/issue/NAT-6/inventory-available-data-sources-and-campaign-history
+    file: docs/tasks/u1/002-inventory-data-sources.md
+  TASK-003:
+    issue: NAT-7
+    issueId: 634905d1-b7d6-41e8-a2cb-b75045a27d9e
+    url: https://linear.app/barenonathalie/issue/NAT-7/obtain-data-access-and-privacy-approvals
+    file: docs/tasks/u1/003-confirm-data-access-and-permissions.md
+  TASK-004:
+    issue: NAT-9
+    issueId: 8a2e0e7e-7b75-4b10-9808-fdd48dc2f7e5
+    url: https://linear.app/barenonathalie/issue/NAT-9/profile-pilot-data-quality-and-distributions
+    file: docs/tasks/u1/004-profile-data-quality.md
+  TASK-005:
+    issue: NAT-10
+    issueId: bf864165-66bd-4a4b-9979-738bc63478ef
+    url: https://linear.app/barenonathalie/issue/NAT-10/audit-variable-temporal-availability-and-campaign-cutoffs
+    file: docs/tasks/u1/005-audit-temporality-and-cutoffs.md
+  TASK-006:
+    issue: NAT-11
+    issueId: 6ab9bbf3-e1a3-4419-9bd4-65adb5bd6951
+    url: https://linear.app/barenonathalie/issue/NAT-11/assess-longitudinal-and-seasonal-history-sufficiency
+    file: docs/tasks/u1/006-assess-longitudinal-campaign-history.md
+  TASK-007:
+    issue: NAT-8
+    issueId: 85d509bb-d74b-4358-8636-fbc3214b796c
+    url: https://linear.app/barenonathalie/issue/NAT-8/validate-commercial-and-financial-baseline-metrics
+    file: docs/tasks/u1/007-establish-commercial-financial-baseline.md
+  TASK-008:
+    issue: NAT-12
+    issueId: 2a9faf21-cf28-4ce9-b820-566db1489236
+    url: https://linear.app/barenonathalie/issue/NAT-12/define-initial-business-strategy-from-exploratory-findings
+    file: docs/tasks/u1/008-define-exploratory-business-strategy.md
+  TASK-009:
+    issue: NAT-13
+    issueId: 6c55facb-134d-4dfe-a2fa-d63990b73d51
+    url: https://linear.app/barenonathalie/issue/NAT-13/approve-mvp-scope-and-stage-gates
+    file: docs/tasks/u1/009-approve-mvp-scope.md
+  TASK-010:
+    issue: NAT-15
+    issueId: e4746811-f691-47be-8820-c83b12805cea
+    url: https://linear.app/barenonathalie/issue/NAT-15/define-campaign-snapshot-and-point-in-time-data-contract
+    file: docs/tasks/u1/010-define-campaign-data-contract.md
+  TASK-011:
+    issue: NAT-16
+    issueId: a6bbc04b-7e11-4b16-b7c3-b0d9a7f37e09
+    url: https://linear.app/barenonathalie/issue/NAT-16/build-point-in-time-pilot-modeling-dataset
+    file: docs/tasks/u1/011-build-point-in-time-pilot-dataset.md
+  TASK-012:
+    issue: NAT-18
+    issueId: cc12ab0e-eab6-45e7-9180-587a73f0e801
+    url: https://linear.app/barenonathalie/issue/NAT-18/publish-feature-dictionary-and-data-quality-rules
+    file: docs/tasks/u1/012-publish-feature-dictionary-and-quality-rules.md
+  TASK-013:
+    issue: NAT-19
+    issueId: 680a66be-144e-4626-ad98-dae46a1eb91a
+    url: https://linear.app/barenonathalie/issue/NAT-19/create-and-evaluate-candidate-derived-features
+    file: docs/tasks/u1/013-engineer-and-screen-features.md
+  TASK-014:
+    issue: NAT-17
+    issueId: c58664c1-c190-4f43-b49f-5d7cc5cf9068
+    url: https://linear.app/barenonathalie/issue/NAT-17/design-customer-and-campaign-history-retention
+    file: docs/tasks/u1/014-design-campaign-history-storage.md
+  TASK-015:
+    issue: NAT-14
+    issueId: ed00b132-6ae1-422b-94c7-b835831c5fb8
+    url: https://linear.app/barenonathalie/issue/NAT-14/evaluate-score-and-mora-roles-with-risk
+    file: docs/tasks/u1/015-define-risk-eligibility-scenarios.md
+  TASK-016:
+    issue: NAT-20
+    issueId: cb42909d-8fc1-4223-bf5a-f8b692a975b3
+    url: https://linear.app/barenonathalie/issue/NAT-20/define-modeling-split-leakage-controls-and-evaluation-protocol
+    file: docs/tasks/u1/016-define-validation-and-leakage-protocol.md
+  TASK-017:
+    issue: NAT-21
+    issueId: 540496a4-4510-4759-aff1-867931e4b21a
+    url: https://linear.app/barenonathalie/issue/NAT-21/train-baseline-propensity-model
+    file: docs/tasks/u1/017-train-baseline-propensity-model.md
+  TASK-018:
+    issue: NAT-24
+    issueId: 91b4f7d5-dc8f-4127-a2ba-ccad89c24ec3
+    url: https://linear.app/barenonathalie/issue/NAT-24/evaluate-baseline-predictive-and-ranking-performance
+    file: docs/tasks/u1/018-evaluate-baseline-model.md
+  TASK-019:
+    issue: NAT-22
+    issueId: b206c883-8053-4fe9-945b-9e41d7e44575
+    url: https://linear.app/barenonathalie/issue/NAT-22/assess-feasibility-of-longitudinal-and-deep-learning-approaches
+    file: docs/tasks/u1/019-assess-longitudinal-model-feasibility.md
+  TASK-020:
+    issue: NAT-25
+    issueId: f9076aee-a16f-4ee5-b77f-e913ded1c6fe
+    url: https://linear.app/barenonathalie/issue/NAT-25/select-model-approach-and-document-trade-offs
+    file: docs/tasks/u1/020-select-model-approach.md
+  TASK-021:
+    issue: NAT-26
+    issueId: da9d9ac9-7db0-40d1-9e8b-d365c508ae09
+    url: https://linear.app/barenonathalie/issue/NAT-26/define-calibration-and-monitoring-thresholds
+    file: docs/tasks/u1/021-define-calibration-and-monitoring-protocol.md
+  TASK-022:
+    issue: NAT-28
+    issueId: 3292c827-a2ab-4917-b86e-08ef8a258c3b
+    url: https://linear.app/barenonathalie/issue/NAT-28/build-batch-scoring-eligibility-and-decile-output
+    file: docs/tasks/u1/022-build-batch-scoring-and-prioritization.md
+  TASK-023:
+    issue: NAT-29
+    issueId: 6c45a247-6a71-4068-99ae-7a384a0dcfb0
+    url: https://linear.app/barenonathalie/issue/NAT-29/build-decile-analysis-and-contact-volume-simulations
+    file: docs/tasks/u1/023-build-decile-and-contact-scenario-analysis.md
+  TASK-024:
+    issue: NAT-30
+    issueId: dad7168b-afe1-449b-8f99-7a54306590b3
+    url: https://linear.app/barenonathalie/issue/NAT-30/define-campaign-feedback-file-and-outcome-data-contract
+    file: docs/tasks/u1/024-define-campaign-feedback-file.md
+  TASK-025:
+    issue: NAT-31
+    issueId: 45ec9341-bf8d-4f47-a408-f3f1ef3a04e4
+    url: https://linear.app/barenonathalie/issue/NAT-31/deliver-visual-campaign-results-and-excel-export
+    file: docs/tasks/u1/025-deliver-visual-report-and-excel.md
+  TASK-026:
+    issue: NAT-33
+    issueId: 1334c281-ef9d-46a1-9296-382a0be5a116
+    url: https://linear.app/barenonathalie/issue/NAT-33/prepare-operational-csv-and-campaign-runbook
+    file: docs/tasks/u1/026-prepare-operational-csv-and-runbook.md
+  TASK-027:
+    issue: NAT-32
+    issueId: 585e321f-b301-4b0c-8ff7-835dd96dd7c0
+    url: https://linear.app/barenonathalie/issue/NAT-32/design-experiment-holdout-and-statistical-power-analysis
+    file: docs/tasks/u1/027-design-statistical-experiment.md
+  TASK-028:
+    issue: NAT-34
+    issueId: c81130b6-2d03-4905-abf8-e5d8413b75c3
+    url: https://linear.app/barenonathalie/issue/NAT-34/obtain-approvals-and-confirm-experiment-readiness
+    file: docs/tasks/u1/028-obtain-experiment-and-risk-approvals.md
+  TASK-029:
+    issue: NAT-35
+    issueId: 06c09137-970f-4c42-8998-c77569ee4dc8
+    url: https://linear.app/barenonathalie/issue/NAT-35/execute-experiment-and-capture-campaign-outcomes
+    file: docs/tasks/u1/029-execute-experiment-and-capture-outcomes.md
+  TASK-030:
+    issue: NAT-36
+    issueId: 903f8268-ec9d-4dbc-ab9c-0aa201e41260
+    url: https://linear.app/barenonathalie/issue/NAT-36/analyze-experiment-results-and-recommend-business-decision
+    file: docs/tasks/u1/030-analyze-experiment-and-business-impact.md
+  TASK-031:
+    issue: NAT-37
+    issueId: 297f48a1-1268-4807-bea7-2c1ac3017275
+    url: https://linear.app/barenonathalie/issue/NAT-37/operationalize-monitoring-calibration-and-model-version-governance
+    file: docs/tasks/u1/031-operationalize-monitoring-calibration-and-retraining.md
+  TASK-032:
+    issue: NAT-23
+    issueId: 1c227fa0-f316-47aa-90f0-5e8365d26f3e
+    url: https://linear.app/barenonathalie/issue/NAT-23/estimate-bootstrap-uncertainty-intervals-for-model-and-business-goals
+    file: docs/tasks/u1/032-bootstrap-uncertainty-intervals.md
+  TASK-033:
+    issue: NAT-27
+    issueId: e238940d-a172-4716-8e8a-5b28e6fb16f9
+    url: https://linear.app/barenonathalie/issue/NAT-27/implement-pre-scoring-population-and-feature-drift-gate
+    file: docs/tasks/u1/033-implement-pre-scoring-drift-gate.md
